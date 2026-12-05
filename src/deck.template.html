@@ -105,13 +105,14 @@ p,li{font-size:28px;line-height:1.38}
 .shot img{width:100%;height:auto}
 
 /* cover */
-.cover{justify-content:center}
+.cover{justify-content:center;padding-top:70px;padding-bottom:210px}
 .on-cover .brand{opacity:0;pointer-events:none}
 .brand{transition:opacity .4s}
-.cover .logo-cover{width:150px;height:auto;display:block;margin:0 0 26px -4px}
+.cover .logo-cover{width:104px;height:auto;display:block;margin:0 0 20px -2px}
 .cover h1{font-size:214px;line-height:.86;letter-spacing:-.05em;font-weight:800;margin:6px 0 0 -8px}
 .cover h1 em{font-style:normal;background:linear-gradient(100deg,var(--sky),var(--lav) 60%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.cover .sub{font-size:46px;line-height:1.2;font-weight:600;letter-spacing:-.02em;max-width:18ch;margin-top:38px}
+.cover .brand{display:inline-flex;flex-direction:column;align-items:center;align-self:flex-start}
+.cover .sub{font-size:44px;line-height:1.2;font-weight:600;letter-spacing:-.02em;margin-top:34px;text-align:center;width:0;min-width:100%}
 .cover .meta{font-size:26px;opacity:.72;margin-top:26px;line-height:1.5}
 .cover .acts{display:flex;gap:16px;margin-top:40px}
 .cover .phones{position:absolute;right:80px;top:170px;width:640px;height:780px}
@@ -263,10 +264,10 @@ p,li{font-size:28px;line-height:1.38}
   <section class="slide cover active" data-title="DealDesk" data-bg="40,-25,-15,35,65,55">
     <img class="rv logo-cover" src="{{logo_eye}}" alt="DealDesk logo">
     <div class="kick rv"><b>Case Study</b> Process journey</div>
-    <h1 class="rv" style="--d:1">Deal<em>Desk</em></h1>
-    <p class="sub rv" style="--d:2">A second look before a deal message leaves the firm.</p>
-    <p class="meta rv" style="--d:3">Sara Ruíz Díaz · UX/UI designer · Bogotá · 2026<br>Fictional product, fictional data (Project Harbor). Nothing is sent.</p>
-    <p class="rv" style="--d:3;font-size:25px;line-height:1.4;opacity:.82;margin-top:22px;max-width:1000px">A product design exercise, from research to an app prototype and a commercial landing page.</p>
+    <div class="brand rv" style="--d:1"><h1>Deal<em>Desk</em></h1>
+    <p class="sub">A second look before a deal message leaves the firm.</p></div>
+    <p class="meta rv" style="--d:3">Sara Ruíz Díaz · UX/UI designer · Bogotá · 2026</p>
+    <p class="rv" style="--d:3;font-size:25px;line-height:1.4;opacity:.82;margin-top:22px;max-width:1000px">A product design exercise with a fictional product, from research to an app prototype and a commercial homepage.</p>
     <div class="acts rv" style="--d:4">
       <button class="pill solid" data-films="0"><svg class="i"><use href="#i-play"/></svg>Walkthrough video</button>
       <a class="pill" data-win="doc" href="https://docs.google.com/document/d/1Jb8DXUiw38asgy87BJ-0_FzC22e7xWG9I_ZCT2hPUUU/edit?usp=sharing" target="_blank" rel="noopener"><svg class="b"><use href="#b-gdocs"/></svg>Open the process document<svg class="i"><use href="#i-out"/></svg></a>
